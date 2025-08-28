@@ -1,0 +1,17 @@
+name: system_prompts_leaks
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/f340a980-ed56-43a6-a05a-b7156f64ca74
+description: Collection of extracted System Prompts from popular chatbots like ChatGPT, Claude & Gemini
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/In-Pro-Org/system_prompts_leaks
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
